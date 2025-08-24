@@ -1,0 +1,40 @@
+### OS / Editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.fleet/
+
+### Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+### Node
+node_modules/
+.npm
+.eslintcache
+
+### Nuxt dev/build outputs
+.nuxt
+.nitro
+.output
+.cache
+.data
+dist
+storybook-static
+.nuxt-storybook
+
+### Service worker (옵션)
+sw.*
+
+### Tests (원하면)
+coverage/
+*.lcov
+
+### Env files
+.env
+.env.*
+!.env.example
